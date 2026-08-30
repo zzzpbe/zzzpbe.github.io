@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>즈베(커피콩빵)</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, "Noto Sans KR", sans-serif;
+            background: #f5f5f5;
+            color: #111;
+        }
+
+        /* 상단 */
+        header {
+            width: 100%;
+            padding: 24px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .nickname {
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #111;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        /* 메인 */
+        main {
+            min-height: calc(100vh - 80px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        .container {
+            width: min(700px, 100%);
+        }
+
+        .title {
+            margin-bottom: 30px;
+        }
+
+        .title p {
+            color: #888;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        .title h1 {
+            font-size: 48px;
+            letter-spacing: -2px;
+        }
+
+        /* 지뢰 카드 */
+        .mine-card {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 18px;
+            padding: 35px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .mine-label {
+            display: inline-block;
+            padding: 6px 12px;
+            margin-bottom: 25px;
+
+            background: #111;
+            color: white;
+
+            border-radius: 50px;
+
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .mine-card h2 {
+            font-size: 26px;
+            margin-bottom: 15px;
+        }
+
+        .mine-card p {
+            color: #555;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .warning {
+            margin-top: 25px;
+            padding: 18px;
+
+            background: #f1f1f1;
+            border-radius: 12px;
+
+            font-weight: 600;
+        }
+
+        /* 모바일 */
+        @media (max-width: 600px) {
+
+            header {
+                padding: 20px;
+            }
+
+            .title h1 {
+                font-size: 36px;
+            }
+
+            .mine-card {
+                padding: 25px;
+            }
+
+            .mine-card h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="nickname">즈베(커피콩빵)</div>
+
+        <nav>
+            <a href="#mine">지뢰</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <div class="container">
+
+            <div class="title">
+                <p>PERSONAL PAGE</p>
+                <h1>즈베의 지뢰</h1>
+            </div>
+
+            <section id="mine" class="mine-card">
+
+                <div class="mine-label">⚠ 지뢰</div>
+
+                <h2>주의해주세요.</h2>
+
+                <p>
+                    「버억」
+                </p>
+
+                <div class="warning">
+                    위 단어 사용하시면 블블합니다.
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
